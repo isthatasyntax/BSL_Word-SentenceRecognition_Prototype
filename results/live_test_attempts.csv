@@ -1,0 +1,51 @@
+attempt,signer,conditions,target_english,target,recognised,correct,phrase_shown,phrase_correct,n_target,n_recognised,substitutions,insertions,deletions,alignment,duration_s,ended_by,confidence,stable_predictions
+1,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME TEA,False,,False,3,2,0,0,1,ME>ME | LOVE>- | TEA>TEA,10.74,auto (signs missing),0.8,3
+2,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,11.5,auto,0.8,3
+3,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,10.72,auto,0.8,3
+4,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,10.3,auto,0.8,3
+5,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,11.63,auto,0.8,3
+6,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,10.65,auto,0.8,3
+7,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,9.92,auto,0.8,3
+8,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,9.88,auto,0.8,3
+9,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,LOVE TEA,False,,False,3,2,0,0,1,YOU>- | LOVE>LOVE | TEA>TEA,13.45,auto (signs missing),0.8,3
+10,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,10.63,auto,0.8,3
+11,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,10.09,auto,0.8,3
+12,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,9.8,auto,0.8,3
+13,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,10.14,auto,0.8,3
+14,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,10.39,auto,0.8,3
+15,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,10.79,auto,0.8,3
+16,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,10.81,auto,0.8,3
+17,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,9.77,auto,0.8,3
+18,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,10.56,auto,0.8,3
+19,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,10.36,auto,0.8,3
+20,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,10.78,auto,0.8,3
+21,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,11.69,auto,0.8,3
+22,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,9.86,auto,0.8,3
+23,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,10.4,auto,0.8,3
+24,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,8.83,auto,0.8,3
+25,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,9.16,auto,0.8,3
+26,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,9.87,auto,0.8,3
+27,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,9.55,auto,0.8,3
+28,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,9.95,auto,0.8,3
+29,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,9.97,auto,0.8,3
+30,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,9.89,auto,0.8,3
+31,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,10.69,auto,0.8,3
+32,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,10.45,auto,0.8,3
+33,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,10.65,auto,0.8,3
+34,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,10.09,auto,0.8,3
+35,signer1,"seated, eye level, normal lighting",Do you love tea?,YOU LOVE TEA,YOU LOVE TEA,True,Do you love tea?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | TEA>TEA,10.25,auto,0.8,3
+36,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,10.74,auto,0.8,3
+37,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,10.37,auto,0.8,3
+38,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,9.92,auto,0.8,3
+39,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,9.55,auto,0.8,3
+40,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,9.0,auto,0.8,3
+41,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,9.73,auto,0.8,3
+42,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,9.31,auto,0.8,3
+43,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,9.91,auto,0.8,3
+44,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,9.26,auto,0.8,3
+45,signer1,"seated, eye level, normal lighting",I love coffee,ME LOVE COFFEE,ME LOVE COFFEE,True,I love coffee,True,3,3,0,0,0,ME>ME | LOVE>LOVE | COFFEE>COFFEE,9.44,auto,0.8,3
+46,signer1,"seated, eye level, normal lighting",I love tea,ME LOVE TEA,ME LOVE TEA,True,I love tea,True,3,3,0,0,0,ME>ME | LOVE>LOVE | TEA>TEA,9.64,auto,0.8,3
+47,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,9.14,auto,0.8,3
+48,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE YOU,True,I love you,True,3,3,0,0,0,ME>ME | LOVE>LOVE | YOU>YOU,8.58,auto,0.8,3
+49,signer1,"seated, eye level, normal lighting",I love you,ME LOVE YOU,ME LOVE,False,,False,3,2,0,0,1,ME>ME | LOVE>LOVE | YOU>-,9.41,auto (signs missing),0.8,3
+50,signer1,"seated, eye level, normal lighting",Do you love coffee?,YOU LOVE COFFEE,YOU LOVE COFFEE,True,Do you love coffee?,True,3,3,0,0,0,YOU>YOU | LOVE>LOVE | COFFEE>COFFEE,10.07,auto,0.8,3
