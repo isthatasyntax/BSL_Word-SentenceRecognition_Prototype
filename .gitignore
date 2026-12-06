@@ -1,0 +1,20 @@
+# Recordings contain video of people's faces - never commit them
+data/
+bsl_data/
+*.mp4
+*.npz
+!models/pretrained/*.npz
+
+# Your own trained models (the included one is in models/pretrained)
+models/*.keras
+!models/pretrained/*.keras
+
+# Consent forms and personal documents
+consent/
+
+# Environment and generated files
+.venv/
+logs/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
